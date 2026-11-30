@@ -77,7 +77,8 @@ Ces chiffres sont détaillés dans les [statistiques sur la recherche IA](/stats
 | Core update de mars 2026 | du 27 mars au 8 avril 2026 | Search Status Dashboard |
 | Core update de mai 2026 | du 21 mai au 2 juin 2026 | Search Status Dashboard |
 | Spam update d'août 2026 | à partir du 18 août 2026 | Search Status Dashboard |
-| Core update de novembre 2026 | à partir du 10 novembre 2026 | Search Status Dashboard |
+| Core update de novembre 2026 | du 10 au 24 novembre 2026 | Search Status Dashboard |
+| [Core update de décembre 2026](/core-update-decembre-2026/) | préannoncée le 24 novembre, pas démarrée au 30 novembre 2026 | Search Status Dashboard |
 
 **Ce qu'il faut en retenir :** comptez trois ou quatre mises à jour majeures par an. Le seul calendrier fiable est le [Search Status Dashboard](https://status.search.google.com/) de Google. Pour la mise à jour en cours, voir [la core update de novembre 2026](/core-update-novembre-2026/) ; pour le tableau d'ensemble, [ce qui a vraiment changé entre 2025 et 2026](/tendances-seo-2025/).
 
