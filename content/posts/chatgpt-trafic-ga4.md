@@ -40,7 +40,7 @@ Deux précisions importantes, également écrites dans cette page :
 
 Source : Google, Aide Analytics, « Default channel group ». Les définitions des canaux par défaut ne sont pas modifiables et peuvent évoluer. La liste exacte des sources reconnues est dans un tableur téléchargeable, que je n'ai pas ouvert : vérifiez-y votre assistant avant de supposer qu'il est couvert.
 
-Je n'ai trouvé aucune déclaration officielle de Google sur une séparation possible des clics AI Overviews dans GA4. La documentation les fusionne explicitement avec la recherche organique. Pour approcher ce chiffre, il faut passer par la Search Console, qui a son propre [rapport sur les réponses IA](/search-console-rapport-ia/).
+Je n'ai trouvé aucune déclaration officielle de Google sur une séparation possible des clics AI Overviews dans GA4. La documentation les fusionne explicitement avec la recherche organique. Pour approcher ce chiffre, passez par la Search Console : depuis le 1er décembre 2026, son [rapport sur les réponses IA](/search-console-clics-ia/) affiche les clics et le CTR des AI Overviews et de l'AI Mode, ce que GA4 ne sépare pas.
 
 ## Où voir ce trafic dans les rapports ?
 

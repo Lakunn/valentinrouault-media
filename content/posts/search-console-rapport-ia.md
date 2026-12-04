@@ -11,9 +11,11 @@ meta_description: "Le rapport IA générative de la Search Console mesure vos im
 essentiel:
   - "Annoncé le **3 juin 2026**, le rapport isole les impressions d'un site dans les **AI Overviews**, l'**AI Mode** et les fonctions IA de **Discover**. Il est disponible pour tous les sites depuis la fin de l'été 2026."
   - "Les données commencent au **18 mai 2026**, sans historique antérieur."
-  - "Il montre des **impressions** par page, pays, appareil et date, mais **ni les clics ni les requêtes**."
+  - "Il montrait des **impressions** par page, pays, appareil et date, mais **ni les clics ni les requêtes** (les clics ont été ajoutés le 1er décembre 2026)."
   - "Ce ne sont pas des données nouvelles : ces impressions étaient déjà comptées, mélangées, dans le rapport Performances classique."
 ---
+
+> **Mise à jour du 4 décembre 2026.** Depuis le 1er décembre, le rapport affiche aussi les **clics et le CTR** des AI Overviews et de l'AI Mode, et Google déploie des groupes de requêtes. Les passages ci-dessous sur l'absence de clics et de requêtes décrivent l'état de juin à novembre. Détail dans [Search Console : les clics des AI Overviews enfin visibles](/search-console-clics-ia/).
 
 Pendant deux ans, la question « mon site apparaît-il dans les AI Overviews ? » n'avait pas de réponse officielle. On recoupait des outils tiers, des captures d'écran et des intuitions. Depuis juin 2026, Google fournit une première réponse dans la Search Console. Elle est partielle, mais elle existe.
 
@@ -39,8 +41,8 @@ C'est suffisant pour répondre à des questions concrètes : quelles pages Googl
 
 ## Ce qu'il ne montre pas
 
-- **Les clics.** On ne sait pas combien de visites viennent spécifiquement des réponses IA.
-- **Les requêtes.** On ne sait pas sur quelles recherches la page est apparue.
+- **Les clics** (jusqu'au 1er décembre 2026). On ne savait pas combien de visites venaient spécifiquement des réponses IA.
+- **Les requêtes individuelles.** Toujours pas affichées : Google parle de groupes de requêtes regroupées par sens, en cours de déploiement.
 - **Les autres assistants.** ChatGPT, Perplexity, Claude ou Copilot ne sont évidemment pas couverts.
 
 Autre point important : ces impressions ne sont **pas nouvelles**. Depuis 2025, Google les compte déjà dans le rapport Performances classique, mélangées aux résultats traditionnels. Le nouveau rapport les isole, il ne s'y ajoute pas.
