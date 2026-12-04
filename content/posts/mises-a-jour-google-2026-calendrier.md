@@ -13,7 +13,7 @@ keywords_secondaires:
   - "google search status dashboard"
 dek: "Trois core updates, quatre spam updates, une mise à jour Discover et une core update de décembre annoncée : le calendrier de 2026 d'après le tableau de bord officiel de Google, avec la durée de chaque déploiement et ce qu'on peut en tirer pour dater une baisse de trafic."
 seo_title: "Mises à jour Google 2026 : calendrier des core et spam updates"
-meta_description: "Core updates, spam updates et mise à jour Discover de 2026 : dates et durées d'après le tableau de bord officiel de Google, et comment dater une baisse de trafic."
+meta_description: "Core updates, spam updates et mise à jour Discover de 2026 : dates et durées selon le tableau de bord officiel de Google, et comment dater une baisse de trafic."
 essentiel:
   - "Le tableau de bord officiel de Google liste, pour 2026, **3 core updates terminées** (mars, mai, novembre), **4 spam updates** et **1 mise à jour Discover** ; la core update de décembre est annoncée sans date de fin."
   - "Un déploiement dure de **quelques heures à presque trois semaines** : 19 h 30 pour la plus courte, 21 jours pour la mise à jour Discover de février."
