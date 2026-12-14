@@ -4,18 +4,18 @@ Un sujet entre dans le plan quand au moins deux sources en parlent, ou une sourc
 
 | Sujet | Score | Sources | Signal | Type | Contenu existant | Rapport |
 | --- | --- | --- | --- | --- | --- | --- |
-| Spam et pénalités | 30.0 | 10 | en hausse | annonce | /mises-a-jour-google-2026-calendrier/, /search-console-clics-ia/, /search-console-rapport-ia/ | [2026-12-13](2026-12-13.md) |
-| How people searched in new ways in 2026 | 30.0 | 8 | en hausse | debat | /perplexity-seo/, /strategies-seo/, /search-console-clics-ia/ | [2026-12-13](2026-12-13.md) |
-| ChatGPT et OpenAI | 21.7 | 8 | – | debat | /meilleurs-outils-ia-redaction-seo/, /llms-txt/, /chatgpt-trafic-ga4/ | [2026-12-13](2026-12-13.md) |
-| AI Overviews / Aperçus IA | 20.0 | 9 | – | etude | /search-console-clics-ia/, /search-console-rapport-ia/, /stats-geo/ | [2026-12-13](2026-12-13.md) |
-| Mises à jour de l'algorithme | 19.5 | 5 | écart FR | annonce | /mises-a-jour-google-2026-calendrier/, /search-console-clics-ia/, /google-penalise-contenu-ia/ | [2026-12-13](2026-12-13.md) |
-| Search Console | 19.1 | 6 | écart FR | etude | /search-console-vs-google-analytics/, /search-console-clics-ia/, /search-console-rapport-ia/ | [2026-12-13](2026-12-13.md) |
-| GEO et visibilité dans les IA | 18.3 | 7 | – | debat | /seo-ia/, /perplexity-seo/, /zero-click-searches/ | [2026-12-13](2026-12-13.md) |
-| Mode IA de Google | 15.6 | 5 | écart FR | debat | /google-search-innove-pour-la-rentree-2025-nouvelles-fonctionnalites-ia-et-outils-pratiques-pour-etudiants-et-familles/, /search-console-clics-ia/, /tendances-seo-2025/ | [2026-12-13](2026-12-13.md) |
-| E-commerce et Merchant Center | 13.3 | 5 | – | debat | /perplexity-seo/, /seo-ecom-chat-gpt/, /plugin-wordpress/ | [2026-12-13](2026-12-13.md) |
-| Google Discover | 12.0 | 7 | en hausse | debat | /search-console-clics-ia/, /perplexity-seo/ | [2026-12-13](2026-12-13.md) |
-| SEO technique (crawl, indexation, rendu) | 12.0 | 7 | – | etude | /seo-technique-guide/, /seo-ecom-chat-gpt/, /redaction-article-premier-google/ | [2026-12-13](2026-12-13.md) |
-| SEO local | 10.7 | 4 | – | declaration | /perplexity-seo/, /stats-geo/, /seo-technique-guide/ | [2026-12-13](2026-12-13.md) |
-| Search Live adds new visual responses for your voice conversations. | 10.4 | 2 | écart FR en hausse | annonce | – | [2026-12-13](2026-12-13.md) |
-| Year in Search 2026: Explore this year’s top trending searches. | 10.4 | 3 | écart FR en hausse | debat | /perplexity-seo/, /seo-technique-guide/, /search-console-rapport-ia/ | [2026-12-13](2026-12-13.md) |
-| Gemini | 9.0 | 6 | – | debat | /search-console-clics-ia/, /meilleurs-solutions-agents-ia/, /google-vs-chatgpt-tendances/ | [2026-12-13](2026-12-13.md) |
+| Mode IA de Google | 31.2 | 7 | écart FR | debat | /google-search-innove-pour-la-rentree-2025-nouvelles-fonctionnalites-ia-et-outils-pratiques-pour-etudiants-et-familles/, /seo-ia/, /search-console-clics-ia/ | [2026-12-14](2026-12-14.md) |
+| How people searched in new ways in 2026 | 31.2 | 6 | écart FR en hausse | declaration | /search-console-clics-ia/, /perplexity-seo/, /seo-chatgpt/ | [2026-12-14](2026-12-14.md) |
+| ChatGPT et OpenAI | 28.0 | 9 | – | debat | /meilleurs-outils-ia-redaction-seo/, /chatgpt-trafic-ga4/, /chatgpt-business-hub/ | [2026-12-14](2026-12-14.md) |
+| AI Overviews / Aperçus IA | 26.0 | 7 | – | debat | /search-console-clics-ia/, /search-console-rapport-ia/, /stats-geo/ | [2026-12-14](2026-12-14.md) |
+| Year in Search 2026: Explore this year’s top trending searches. | 26.0 | 5 | écart FR en hausse | debat | /perplexity-seo/, /seo-technique-guide/, /seo-chatgpt/ | [2026-12-14](2026-12-14.md) |
+| Search Console | 24.0 | 7 | – | etude | /search-console-vs-google-analytics/, /search-console-clics-ia/, /chatgpt-business-hub/ | [2026-12-14](2026-12-14.md) |
+| Mises à jour de l'algorithme | 23.4 | 5 | écart FR | annonce | /mises-a-jour-google-2026-calendrier/, /search-console-clics-ia/, /google-penalise-contenu-ia/ | [2026-12-14](2026-12-14.md) |
+| GEO et visibilité dans les IA | 22.0 | 8 | – | debat | /zero-click-searches/, /seo-ia/, /seo-chatgpt/ | [2026-12-14](2026-12-14.md) |
+| E-commerce et Merchant Center | 22.0 | 7 | – | debat | /seo-ecom-chat-gpt/, /plugin-wordpress/, /perplexity-seo/ | [2026-12-14](2026-12-14.md) |
+| SEO technique (crawl, indexation, rendu) | 22.0 | 7 | – | etude | /core-web-vitals-inp-lcp-cls/, /seo-technique-guide/, /mises-a-jour-google-2026-calendrier/ | [2026-12-14](2026-12-14.md) |
+| Gemini | 20.0 | 7 | – | debat | /llms-txt/, /meilleurs-solutions-agents-ia/, /google-vs-chatgpt-tendances/ | [2026-12-14](2026-12-14.md) |
+| Spam et pénalités | 18.7 | 8 | en hausse | annonce | /mises-a-jour-google-2026-calendrier/, /search-console-clics-ia/, /search-console-rapport-ia/ | [2026-12-14](2026-12-14.md) |
+| Google's John Mueller On What's Not Genuinely Useful Programmatic Content | 15.6 | 3 | écart FR en hausse | declaration | /search-console-vs-google-analytics/, /refonte-site-seo-cro/ | [2026-12-14](2026-12-14.md) |
+| Google files second amended complaints against SerpApi for scraping its search r | 10.4 | 2 | écart FR | declaration | – | [2026-12-14](2026-12-14.md) |
+| Bing et Copilot | 10.0 | 3 | – | debat | /bing-webmaster-tools-indexnow/ | [2026-12-14](2026-12-14.md) |
