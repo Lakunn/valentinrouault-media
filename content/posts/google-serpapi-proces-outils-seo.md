@@ -75,7 +75,7 @@ Ce que je ne sais pas : si les tarifs des outils vont augmenter à cause de ce p
 
 - La réponse de SerpApi, attendue au plus tard le **11 janvier 2027**. Une nouvelle demande de rejet est probable.
 - La décision de la juge sur cette troisième plainte : un rejet définitif fermerait la voie du DMCA pour Google.
-- L'issue de la plainte de Reddit, qui vise aussi Perplexity : c'est elle qui dira si un moteur de réponse peut s'appuyer sur des résultats Google collectés par d'autres. Je l'avais évoqué en parlant des [sources que citent les IA](/ia-citent-reddit-wikipedia/).
+- L'issue de la plainte de Reddit, qui vise aussi Perplexity : c'est elle qui dira si un moteur de réponse peut s'appuyer sur des résultats Google collectés par d'autres.
 
 <section class="faq" markdown="1">
 
