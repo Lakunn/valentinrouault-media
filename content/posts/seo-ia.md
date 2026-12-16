@@ -18,7 +18,7 @@ essentiel:
   - "Depuis juin 2026, la Search Console mesure les impressions dans les AI Overviews et l'AI Mode ; pour les autres assistants, un panel de requêtes suivi dans le temps reste nécessaire."
 ---
 
-Être premier sur Google ne suffit plus. Sur une part croissante des recherches, la réponse est rédigée par une IA qui cite quelques sources et ignore les autres. Le **GEO** (*Generative Engine Optimization*) regroupe les méthodes pour faire partie de ces sources.
+Être premier sur Google ne suffit plus. Sur une part croissante des recherches, la réponse est rédigée par une IA qui cite quelques sources et ignore les autres. Le **GEO** (*Generative Engine Optimization*) regroupe les méthodes pour faire partie de ces sources. Ses bases restent celles du [référencement naturel](/referencement-naturel-definition/) : une page que Google n'a pas indexée ne sera pas citée.
 
 Ce guide explique d'abord comment les moteurs génératifs construisent une réponse, puis détaille les leviers qui comptent, et enfin comment mesurer les progrès.
 

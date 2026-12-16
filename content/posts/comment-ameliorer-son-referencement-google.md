@@ -17,7 +17,7 @@ essentiel:
   - "Avec les réponses générées par IA, l'objectif s'élargit : être **cité**, pas seulement être cliqué."
 ---
 
-Le référencement naturel reste l'un des leviers les plus durables pour développer sa visibilité : un bon classement attire des visiteurs qualifiés, sans payer chaque clic. Voici les fondamentaux, pour savoir par où commencer et où concentrer ses efforts.
+Le référencement naturel reste l'un des leviers les plus durables pour développer sa visibilité : un bon classement attire des visiteurs qualifiés, sans payer chaque clic. Si vous partez de zéro, commencez par [la définition du référencement naturel et le fonctionnement de Google](/referencement-naturel-definition/). Voici les fondamentaux, pour savoir par où commencer et où concentrer ses efforts.
 
 ## Les trois piliers du SEO
 
