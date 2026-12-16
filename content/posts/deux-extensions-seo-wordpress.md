@@ -75,7 +75,7 @@ Mon avis : sur un petit site géré par une seule personne, la simplicité de Yo
 2. **Importez** les données de l'extension que vous retirez dans celle que vous gardez : Rank Math sait importer depuis Yoast, et Yoast propose un outil d'import depuis d'autres extensions.
 3. **Désactivez** l'extension retirée, sans la supprimer tout de suite.
 4. **Recrawlez** et comparez à l'état de référence : un seul titre, une seule canonical, et surtout des descriptions présentes partout.
-5. **Vérifiez le sitemap** déclaré dans la Search Console et dans Bing Webmaster Tools.
+5. **Vérifiez le sitemap** déclaré dans la Search Console et dans Bing Webmaster Tools, et lisez la fin du fichier XML pour savoir quelle extension le signe : sur mon site, c'était [Rank Math, alors que je réglais Yoast](/articles-reecrits-pas-reexplores/).
 6. Supprimez l'extension une à deux semaines plus tard, quand rien n'a bougé.
 
 Le point 4 n'est pas une formalité. Sur mon site, l'arrêt des balises de Rank Math a fait disparaître la meta description de 34 pages, celles dont la description n'existait que de son côté. Je l'ai vu au contrôle qui a suivi et je l'ai corrigé dans la foulée. Sans ce contrôle, je ne l'aurais pas vu.

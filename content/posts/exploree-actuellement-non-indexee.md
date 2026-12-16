@@ -90,6 +90,7 @@ Si vous êtes dans la colonne de droite, ne cherchez pas un réglage miracle. Il
 - **Le statut « Explorée, actuellement non indexée » en masse est un signal de site, pas de page.** Google juge l'ensemble : beaucoup de pages faibles tirent tout le site vers le bas.
 - **La technique d'abord, mais pas seulement.** J'ai trouvé deux vrais défauts techniques ; les corriger était nécessaire, pas suffisant.
 - **Mieux vaut moins de pages, meilleures.** Fusionner trois articles moyens en un bon fait plus que publier trois nouveaux articles moyens.
+- **Une réécriture n'est jugée qu'une fois relue.** Un mois après les réécritures, Google n'en avait exploré aucune : j'en ai fait [la suite de ce cas](/articles-reecrits-pas-reexplores/).
 
 <section class="faq" markdown="1">
 
