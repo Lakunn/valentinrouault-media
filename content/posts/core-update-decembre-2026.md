@@ -59,7 +59,7 @@ Regardez ce qu'il y a dans ces deux semaines :
 - **1er décembre** : premier jour possible pour la mise à jour suivante. Elle peut aussi partir le 15, personne ne sait.
 - **9 novembre** : début d'un bug d'enregistrement reconnu par Google, qui fait baisser les impressions du rapport IA générative jusqu'au 11. Il touche le dernier jour de la référence.
 
-Et entre les deux, le 18 novembre, l'outil [Nozzle](https://nozzle.io/blog/google-killing-incognito-searches/) n'a reçu pendant dix heures que 11,6 % de ses relevés habituels. Il fait le lien avec le mur de connexion que Google a montré à des navigateurs privés. Si votre suivi de positions fait un trou ce jour-là, ce n'est peut-être pas la core update. Je dis peut-être : le chiffre vient d'un seul éditeur.
+Et entre les deux, le 18 novembre, l'outil [Nozzle](https://nozzle.io/blog/google-killing-incognito-searches/) n'a reçu pendant dix heures que 11,6 % de ses relevés habituels. Il fait le lien avec le mur de connexion que Google a montré à des navigateurs privés. Si votre suivi de positions fait un trou ce jour-là, ce n'est peut-être pas la core update. Je dis peut-être : le chiffre vient d'un seul éditeur. Le contexte, c'est la fermeture progressive de l'accès aux résultats de Google, que je détaille à propos du [procès contre SerpApi](/google-serpapi-proces-outils-seo/).
 
 Autrement dit, les bilans « gagnants et perdants de novembre » que vous allez lire reposent sur une mesure bancale. Le mien aussi, si j'en faisais un. Je préfère m'abstenir.
 
