@@ -1,5 +1,5 @@
 ---
-title: "SEO pour les IA (GEO) : le guide complet pour être cité par ChatGPT, Perplexity et Google"
+title: "Référencement IA (GEO) : le guide pour être cité par ChatGPT, Perplexity et Google"
 slug: seo-ia
 status: publish
 date: '2025-09-22T18:04:58'
@@ -8,19 +8,50 @@ wp_id: 309
 categories:
 - blog
 cover_id: 315
-dek: "Comment les moteurs génératifs choisissent leurs sources, et les cinq leviers qui augmentent vos chances d'être cité : extractibilité, fraîcheur, originalité, autorité de marque et couverture thématique."
-seo_title: "SEO pour les IA (GEO) : le guide complet pour être cité"
-meta_description: "Le guide du GEO : comment ChatGPT, Perplexity et les AI Overviews choisissent leurs sources, et les 5 leviers pour être cité, avec la méthode pour mesurer."
+dek: "Référencement IA, GEO, AEO : ce que recouvrent ces mots, comment les moteurs génératifs choisissent leurs sources, les cinq leviers qui augmentent vos chances d'être cité, les outils pour le mesurer et un plan pour démarrer."
+seo_title: "Référencement IA (GEO) : le guide pour être cité par les IA"
+meta_description: "Référencement IA ou GEO : comment ChatGPT, Perplexity et les AI Overviews choisissent leurs sources, 5 leviers pour être cité, les outils de suivi et un plan."
+keyword: "référencement ia"
+keywords_secondaires:
+  - "geo seo"
+  - "seo ia"
+  - "stratégie geo"
+  - "outil geo seo"
 essentiel:
-  - "Un moteur génératif répond à partir de deux sources : ce que le modèle a appris pendant son entraînement, et des **recherches web lancées au moment de la question** (les sous-requêtes, ou *fan-out queries*)."
-  - "Pour être repris via la recherche web, il faut d'abord être **bien indexé et bien classé** : le GEO prolonge le SEO, il ne le remplace pas."
+  - "Référencement IA, GEO, AEO, LLMO : **quatre noms pour la même démarche**, être repris dans les réponses des assistants. Google l'écrit lui-même : pour sa recherche, optimiser pour l'IA revient à faire du SEO."
+  - "Un moteur génératif répond à partir de deux sources : ce que le modèle a appris pendant son entraînement, et des **recherches web lancées au moment de la question** (les sous-requêtes, ou *fan-out queries*). Pour être repris, il faut d'abord être **bien indexé et bien classé**."
   - "Cinq leviers propres au GEO : contenus **extractibles**, **frais** et datés, **originaux**, une **marque citée ailleurs**, et une **couverture complète** du sujet."
   - "Depuis juin 2026, la Search Console mesure les impressions dans les AI Overviews et l'AI Mode ; pour les autres assistants, un panel de requêtes suivi dans le temps reste nécessaire."
 ---
 
 Être premier sur Google ne suffit plus. Sur une part croissante des recherches, la réponse est rédigée par une IA qui cite quelques sources et ignore les autres. Le **GEO** (*Generative Engine Optimization*) regroupe les méthodes pour faire partie de ces sources. Ses bases restent celles du [référencement naturel](/referencement-naturel-definition/) : une page que Google n'a pas indexée ne sera pas citée.
 
-Ce guide explique d'abord comment les moteurs génératifs construisent une réponse, puis détaille les leviers qui comptent, et enfin comment mesurer les progrès.
+Ce guide pose d'abord les mots, explique comment les moteurs génératifs construisent une réponse, détaille les leviers qui comptent, puis les outils pour mesurer et un plan pour démarrer.
+
+## Référencement IA, GEO, AEO, LLMO : de quoi parle-t-on ?
+
+Le **référencement IA** désigne l'ensemble des actions qui augmentent la probabilité qu'une marque, une page ou une donnée soit reprise, citée ou recommandée dans une réponse rédigée par une IA : ChatGPT, Gemini, Claude, Perplexity, Copilot, Mistral (Le Chat), ou les AI Overviews et l'AI Mode de Google. Plusieurs noms circulent pour la même démarche :
+
+| Terme | Signification | Qui l'emploie |
+|---|---|---|
+| **GEO** | *Generative Engine Optimization*, optimisation pour les moteurs génératifs | Le terme le plus répandu, issu d'un article de recherche de 2023 (Aggarwal et al., Princeton) |
+| **AEO** | *Answer Engine Optimization*, optimisation pour les moteurs de réponse | Surtout aux États-Unis, hérité de l'optimisation pour les extraits optimisés |
+| **LLMO** ou **SEO LLM** | Optimisation pour les grands modèles de langage | Agences et outils, souvent pour ChatGPT |
+| **Référencement IA**, **SEO IA** | L'équivalent français courant | France Num, agences, presse |
+
+Ce que dit Google : son guide d'optimisation pour les fonctionnalités d'IA générative (consulté le 21/12/2026) cite l'AEO et le GEO. Puis il tranche : optimiser pour sa recherche par IA revient à optimiser l'expérience de recherche, **donc à faire du SEO**. Ses AI Overviews et son AI Mode puisent dans son index et s'appuient sur ses systèmes de classement habituels.
+
+Mon avis : c'est vrai pour Google, et c'est la moitié du sujet. ChatGPT, Perplexity ou Claude ne sont pas Google : ils interrogent d'autres index, lisent les pages différemment et pèsent la notoriété d'une marque à leur façon. Le mot « GEO » est utile s'il sert à regarder ces moteurs-là aussi. Il devient nuisible quand il sert à vendre des astuces qui remplacent le travail de fond.
+
+### GEO et SEO : ce qui change vraiment
+
+| | SEO | GEO |
+|---|---|---|
+| Objectif | Être classé et cliqué | Être cité, mentionné ou recommandé |
+| Unité de travail | La page et sa requête | Le passage, l'entité, la marque |
+| Moteurs | Google, Bing | Google (AI Overviews, AI Mode), ChatGPT, Perplexity, Copilot, Gemini, Claude |
+| Mesure | Positions, clics, impressions | Taux de citation sur un panel de questions, impressions IA dans la Search Console, trafic référent des assistants |
+| Ce qui ne change pas | Indexation, contenu utile, popularité | Les mêmes : sans eux, rien n'est cité |
 
 ## 1. Comment une IA fabrique une réponse
 
@@ -51,6 +82,20 @@ Deux conséquences pratiques :
 
 1. **Il faut se positionner sur les sous-requêtes**, pas seulement sur la question principale. Chaque angle (prix, comparatif, avis, intégration) mérite une réponse claire quelque part sur votre site.
 2. **Il faut être trouvable par le moteur interrogé**. Une page mal indexée ou mal classée a peu de chances d'être lue, donc citée. Le point de départ reste [l'indexation](/indexation-google/) et le SEO classique.
+
+Google décrit ce mécanisme dans sa documentation sous les noms de RAG (génération augmentée par récupération, ou « ancrage ») et de *query fan-out*. Son exemple : une question sur une pelouse envahie de mauvaises herbes se ramifie en « meilleurs herbicides pour la pelouse », « retirer les mauvaises herbes sans produits chimiques » et « comment éviter les mauvaises herbes ».
+
+### Quel index chaque assistant interroge
+
+| Assistant | Où il cherche ses sources | Statut de l'information |
+|---|---|---|
+| AI Overviews, AI Mode | L'index de Google et ses systèmes de classement | Officiel (documentation Google) |
+| Copilot | L'index de Bing | Officiel (Microsoft) |
+| ChatGPT | Des fournisseurs de recherche tiers, dont Bing, et son propre robot `OAI-SearchBot` | Officiel (aide d'OpenAI) |
+| Perplexity | Son propre index, alimenté par `PerplexityBot` | Officiel (documentation Perplexity) |
+| Claude | Une recherche web tierce, Brave Search selon des analyses publiées en 2025 | Observation, non confirmée par Anthropic |
+
+La conséquence pratique est simple : un site absent de Bing est mal parti dans Copilot et dans ChatGPT. Sur les quatre sites que j'édite, aucun n'était déclaré dans Bing Webmaster Tools quand je les ai audités en novembre 2026. C'est la correction la plus rentable que je connaisse en GEO : [Bing Webmaster Tools et IndexNow](/bing-webmaster-tools-indexnow/), une heure de travail.
 
 ## 2. Les cinq leviers du GEO
 
@@ -91,6 +136,8 @@ Une IA ne lit pas une page comme un humain : elle en extrait des passages. Facil
 
 Le balisage ne fait pas citer une page à lui seul, mais il lève les ambiguïtés : qui écrit, quand, sur quoi.
 
+Nuance importante : Google écrit qu'il n'est **pas nécessaire de découper un contenu en petits morceaux** pour ses systèmes, ni d'ajouter un balisage schema.org spécial pour l'IA. Je ne recommande donc pas de hacher vos pages en fragments. Je recommande des sections qui répondent clairement à la question de leur titre, parce que c'est ce qu'un lecteur pressé veut aussi, et parce que les assistants qui ne sont pas Google n'ont pas publié de consignes équivalentes.
+
 ### Levier 2 : la fraîcheur
 
 Sur les sujets qui évoluent, les moteurs génératifs privilégient les contenus récents et datés.
@@ -119,6 +166,8 @@ Les moteurs génératifs reprennent plus volontiers les sources et les marques q
 - **Liens de qualité** depuis des sites de référence de votre secteur. Voir [le guide du netlinking](/netlinking/) et [le SEO off-site](/off-site-seo/).
 - **Présence sur les plateformes que les IA lisent** : forums, communautés, plateformes vidéo, sites d'avis selon votre secteur.
 
+Une limite : Google prévient que la recherche de « mentions » non authentiques (faux avis, messages de forum commandés) est moins efficace qu'il n'y paraît, ses systèmes anti-spam filtrant ces signaux. Une mention vaut quelque chose quand quelqu'un l'aurait écrite sans vous.
+
 ### Levier 5 : la couverture thématique
 
 Les IA cherchent des sources qui font autorité sur un sujet, pas des pages isolées.
@@ -134,6 +183,16 @@ Les IA cherchent des sources qui font autorité sur un sujet, pas des pages isol
 - **Planifier les mises à jour** des contenus qui comptent, au lieu de publier toujours plus.
 - **Contrôler avant publication** : test des données structurées, rendu mobile, vitesse.
 
+### Ce que vous pouvez ignorer, selon Google
+
+Le guide de Google liste des pratiques sans effet sur sa recherche, IA comprise :
+
+- **Le fichier llms.txt** et les balisages « spéciaux » pour l'IA : Google ne les utilise pas. Ils peuvent servir à d'autres outils ; j'en ai un sur ce site, pour cette raison, et je ne lui attribue aucun gain dans Google. Détails dans [llms.txt : utile ou pas ?](/llms-txt/)
+- **Réécrire pour l'IA** ou décliner toutes les variantes de longue traîne : les systèmes comprennent les synonymes.
+- **Une page par sous-requête** : créer des pages pour chaque requête ramifiée afin de manipuler les réponses relève, pour Google, de l'abus de contenu à grande échelle.
+
+Ce que je retiens de cette liste : la plupart des « astuces GEO » vendues en 2025 et 2026 ne passent pas ce filtre. Ce qui le passe, c'est l'indexation, un contenu qu'on ne trouve pas ailleurs et une marque dont on parle.
+
 ## 4. Mesurer
 
 - **Search Console** : depuis juin 2026, un [rapport dédié à l'IA générative](/search-console-rapport-ia/) donne vos impressions dans les AI Overviews et l'AI Mode, par page.
@@ -147,6 +206,29 @@ Les IA cherchent des sources qui font autorité sur un sujet, pas des pages isol
 
 Les réponses varient d'une session à l'autre : on suit des tendances sur plusieurs semaines, pas des positions figées.
 
+### Les outils de suivi GEO
+
+| Outil | Ce qu'il mesure | Coût |
+|---|---|---|
+| Google Search Console | Impressions et clics dans les AI Overviews et l'AI Mode, groupes de requêtes du rapport Insights | Gratuit |
+| Bing Webmaster Tools | Citations dans Copilot et les résumés IA de Bing (rapport « AI Performance ») | Gratuit |
+| Google Analytics 4 | Visites venues de chatgpt.com, perplexity.ai, copilot.microsoft.com, gemini.google.com | Gratuit, voir [isoler le trafic ChatGPT dans GA4](/chatgpt-trafic-ga4/) |
+| Suites SEO (Ahrefs Brand Radar, Semrush, SE Ranking…) | Mentions de la marque et pages citées sur des panels de questions, dans plusieurs assistants | Payant, en option des abonnements |
+| Un tableur | Votre propre panel de 20 à 50 questions, posées chaque mois | Gratuit, une heure par mois |
+
+Mon avis : commencez par les trois outils gratuits et un panel tenu à la main. Les suites payantes deviennent utiles quand vous suivez plusieurs marques ou plusieurs marchés. Vérifiez alors comment elles posent les questions (langue, pays, connecté ou non) : deux outils qui interrogent ChatGPT différemment donnent des taux de citation différents, et aucun ne voit les conversations réelles des utilisateurs.
+
+## 5. Par où commencer : un plan en six étapes
+
+1. **Vérifier l'accès des robots** : `robots.txt` ouvert à Googlebot, Bingbot, `OAI-SearchBot`, `ChatGPT-User` et `PerplexityBot` (bloquer `GPTBot` ou `ClaudeBot` relève de l'entraînement, c'est un autre choix). Voir [robots.txt et robots des IA](/robots-txt-bots-ia/).
+2. **Déclarer le site dans Bing Webmaster Tools** et activer IndexNow.
+3. **Lister 20 à 50 questions** que vos clients posent, en langage naturel, et noter qui est cité aujourd'hui dans trois assistants.
+4. **Choisir cinq pages** qui devraient répondre à ces questions et les mettre à niveau : réponse directe sous chaque titre, données datées et sourcées, auteur identifié.
+5. **Combler une absence** : la question sur laquelle aucune page ne répond, ou celle où un concurrent est cité à votre place.
+6. **Mesurer après six à huit semaines** sur le même panel, puis recommencer avec cinq autres pages.
+
+Je ne sais pas, à ce jour, combien de temps met une page réécrite à être reprise par ChatGPT : je n'ai pas de série assez longue pour l'affirmer. Côté Google, il faut d'abord qu'elle soit réexplorée, ce qui peut prendre des semaines : sur un guide pratique que j'édite, des articles réécrits entre le 17 novembre et le 4 décembre 2026 n'avaient toujours pas été réexplorés le 16 décembre.
+
 ## Pour aller plus loin
 
 - [Se positionner dans ChatGPT](/seo-chatgpt/)
@@ -159,6 +241,14 @@ Les réponses varient d'une session à l'autre : on suit des tendances sur plusi
 <section class="faq" markdown="1">
 
 ## Questions fréquentes
+
+### Comment s'appelle le référencement sur les IA ?
+
+Le plus souvent GEO (*Generative Engine Optimization*). On lit aussi AEO (*Answer Engine Optimization*), LLMO, SEO LLM, SEO IA ou référencement IA : tous désignent la même démarche, être repris dans les réponses des assistants.
+
+### Comment se référencer sur l'IA ?
+
+Il n'existe pas d'inscription : un assistant cite ce qu'il trouve dans son index ou a appris pendant son entraînement. Concrètement, rendez vos pages indexables par Google et Bing, laissez passer les robots de recherche des assistants, publiez des réponses précises et sourcées, et faites parler de votre marque sur des sites que ces assistants lisent.
 
 ### Quelle différence entre SEO et GEO ?
 
