@@ -187,14 +187,22 @@ add_action(
 	1
 );
 
-/** Les contenus dont la canonical pointe ailleurs sortent du sitemap. */
+/** Les contenus en noindex ou dont la canonical pointe ailleurs sortent du sitemap. */
 add_filter(
 	'wp_sitemaps_posts_query_args',
 	function ( $args ) {
 		$args['meta_query'] = array(
-			'relation' => 'OR',
-			array( 'key' => 'vr_canonical', 'compare' => 'NOT EXISTS' ),
-			array( 'key' => 'vr_canonical', 'value' => '' ),
+			'relation' => 'AND',
+			array(
+				'relation' => 'OR',
+				array( 'key' => 'vr_canonical', 'compare' => 'NOT EXISTS' ),
+				array( 'key' => 'vr_canonical', 'value' => '' ),
+			),
+			array(
+				'relation' => 'OR',
+				array( 'key' => 'vr_noindex', 'compare' => 'NOT EXISTS' ),
+				array( 'key' => 'vr_noindex', 'value' => array( '', '0' ), 'compare' => 'IN' ),
+			),
 		);
 		return $args;
 	}
