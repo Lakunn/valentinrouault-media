@@ -94,7 +94,7 @@ Les résultats varient selon le lieu, l'appareil, l'historique et le moment. La 
 
 ### Les liens dans les AI Overviews ont-ils une position ?
 
-Oui : un lien cité dans un bloc prend la position de ce bloc dans la page. Mais aucun filtre de la Search Console ne permet d'isoler les impressions et les clics venus des réponses IA.
+Oui : un lien cité dans un bloc prend la position de ce bloc dans la page. Dans le rapport Performances, ces impressions sont mélangées aux autres. Pour les isoler, il faut ouvrir [le rapport IA générative](/search-console-rapport-ia/), qui n'affiche pas de position.
 
 </section>
 

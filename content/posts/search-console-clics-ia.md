@@ -17,7 +17,7 @@ meta_description: "Google ajoute les clics et le CTR des réponses IA dans la Se
 essentiel:
   - "Le **1er décembre 2026**, Google a ajouté les **clics et le CTR moyen** aux rapports « IA générative » de la Search Console (Search et Discover). Jusqu'ici, ces clics étaient mélangés au reste du trafic web."
   - "Des **groupes de requêtes** et une **part d'impressions** arrivent par étapes, d'abord pour un sous-ensemble de sites. Les requêtes individuelles restent masquées, par respect de la vie privée."
-  - "Le rapport n'affiche **ni position**, ni **dimension Requêtes** ; la documentation que j'ai lue ne dit pas si ces données sont accessibles par l'API."
+  - "Le rapport n'affiche **ni position**, ni **dimension Requêtes**. L'API, elle, permet d'isoler les performances IA (paramètre `scope`, vérifié le 30 décembre 2026)."
   - "Premier retour de terrain : Barry Schwartz (Search Engine Roundtable) juge que les données de clics et de CTR sont « all over the place » le jour du lancement. Attendez avant de tirer des conclusions."
 ---
 
@@ -59,7 +59,7 @@ Voici ce que dit l'aide de la Search Console sur le rapport « Generative AI per
 
 Deux règles de comptage à connaître, issues de l'aide générale du rapport de performance : l'agrégation par propriété compte pour **une seule impression** deux liens de votre site dans une même réponse, et les dates sont en heure du Pacifique. Les totaux du graphique et ceux du tableau peuvent donc différer.
 
-Ce que la documentation lue ne précise pas : comment est comptée la place d'un lien dans la réponse (citation, carte, lien de support), et si les données du rapport sont accessibles par l'API. Je n'ai pas trouvé de réponse écrite sur ces deux points : si vous automatisez vos exports, testez avant de promettre un suivi.
+Ce que la documentation lue ne précise pas : comment est comptée la place d'un lien dans la réponse (citation, carte, lien de support). Pour automatiser vos exports, en revanche, la documentation de l'API décrit maintenant un paramètre `scope` qui isole les fonctions IA : je l'explique dans [l'API Search Console](/search-console-api/).
 
 ## Que sont les groupes de requêtes et la part d'impressions ?
 
@@ -111,7 +111,7 @@ Pas individuellement. Google propose des groupes de requêtes dans Insights, en 
 
 ### Ces données sont-elles dans l'API de la Search Console ?
 
-Je n'ai trouvé aucune mention d'un accès API dans les pages que j'ai lues. Je ne peux donc ni l'affirmer ni l'exclure.
+Oui. La documentation, relue le 30 décembre 2026, décrit la valeur `generativeAi` du paramètre `scope`, avec des données depuis le 18 mai 2026.
 
 </section>
 

@@ -27,7 +27,7 @@ Dater précisément une baisse de trafic, c'est la moitié du diagnostic. Or les
 
 | Début | Mise à jour | Durée de déploiement |
 |---|---|---|
-| 5 février | **Discover** (« February 2026 Discover update ») | 21 jours 17 h (fin le 27 février) |
+| 5 février | [**Discover**](/google-discover-definition/) (« February 2026 Discover update ») | 21 jours 17 h (fin le 27 février) |
 | 24 mars | **Spam update** de mars | 19 h 30 |
 | 27 mars | **Core update** de mars | 12 jours 4 h |
 | 21 mai | **Core update** de mai | 11 jours 21 h |

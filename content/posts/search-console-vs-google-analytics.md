@@ -40,12 +40,12 @@ La Search Console répond à « comment Google voit et montre mon site ? ». Ana
 Le 12 novembre 2026, Google a publié dans sa documentation Search Central une page qui explique comment identifier le trafic venu de Google Search. Ce que dit Google, en substance :
 
 - **Le referrer est réduit à l'origine.** Google envoie `https://www.google.com/` (ou un domaine local comme `google.fr`), sans chemin, sans paramètre et **sans les mots-clés**. L'application Google sur Android peut envoyer `android-app://com.google.android.googlequicksearchbox/…`.
-- **Search, Discover et Images envoient le même referrer.** Impossible de les séparer dans Analytics ou dans les logs : pour isoler Discover, il faut le rapport Discover de la Search Console.
+- **Search, Discover et Images envoient le même referrer.** Impossible de les séparer dans Analytics ou dans les logs : pour isoler [Discover](/google-discover-definition/), il faut le rapport Discover de la Search Console.
 - **Le referrer peut disparaître** : navigation privée, ouverture dans un nouvel onglet selon le navigateur, passage d'un widget de recherche mobile au navigateur. Ces visites tombent alors en « Direct ».
 - **Les redirections peuvent l'effacer.** Une redirection côté client (JavaScript) remplace le referrer par l'URL de votre propre site ; une redirection qui supprime la query string fait perdre le `gclid` des campagnes Google Ads.
 - **Une politique `Referrer-Policy` trop stricte** sur votre site peut aussi le supprimer.
 
-Ce que la page ne traite pas : la façon d'isoler le trafic venu des **AI Overviews** et du **mode IA**. Leurs clics sont comptés dans le rapport Performances de la Search Console, mais aucun filtre ne permet de les distinguer. Je n'ai pas de méthode fiable à proposer là-dessus, et je me méfie des outils qui prétendent le faire à partir du seul referrer.
+Ce que la page ne traite pas : la façon d'isoler le trafic venu des **AI Overviews** et du **mode IA**. Leurs clics sont comptés dans le rapport Performances de la Search Console, mélangés aux autres. Pour les isoler, il faut [le rapport IA générative](/search-console-rapport-ia/), qui affiche les clics depuis le 1er décembre 2026. Côté Analytics, je me méfie des outils qui prétendent faire ce tri à partir du seul referrer.
 
 ## Les huit raisons de l'écart
 
@@ -94,7 +94,7 @@ Pas depuis le referrer : Google ne transmet pas les termes de recherche. Vous po
 
 ### La Search Console compte-t-elle les clics venus des AI Overviews ?
 
-Oui, ils sont inclus dans le rapport Performances, mais aucun filtre ne permet de les isoler du reste du trafic Web.
+Oui, ils sont inclus dans le rapport Performances. Depuis le 1er décembre 2026, le rapport IA générative les affiche aussi à part.
 
 ### Faut-il installer les deux outils ?
 

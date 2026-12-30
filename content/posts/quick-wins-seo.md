@@ -44,7 +44,7 @@ Les **mots-clés quick win** sont les requêtes pour lesquelles une de vos pages
 2. Cochez **Position moyenne** et **CTR** au-dessus du graphique.
 3. Onglet *Requêtes* : filtrez **Position > 4,9** puis triez par impressions décroissantes (la Search Console ne permet qu'un seul filtre de position à la fois : exportez ensuite vers un tableur pour écarter les positions au-delà de 20).
 4. Pour chaque requête retenue, cliquez dessus puis onglet *Pages* : vous savez quelle page travailler.
-5. Écartez les requêtes de marque et celles qui ne correspondent pas à votre offre. Pour les séparer d'un coup, un filtre regex suffit : voir le [générateur de regex pour la Search Console](/outils-seo/regex-search-console/).
+5. Écartez les requêtes de marque et celles qui ne correspondent pas à votre offre. Pour les séparer d'un coup, un filtre regex suffit : voir le [générateur de regex pour la Search Console](/outils-seo/regex-search-console/). Au-delà de 1 000 requêtes, l'export est coupé : passez par [l'API Search Console](/search-console-api/).
 
 Gardez 10 à 20 requêtes. Au-delà, vous ne saurez plus quelle action a produit quel effet. Et lisez la position avec prudence : c'est une moyenne pondérée par les impressions, qui peut cacher une page en 3e position sur mobile et en 40e sur ordinateur ([ce que mesure la position moyenne](/position-moyenne-search-console/)).
 
