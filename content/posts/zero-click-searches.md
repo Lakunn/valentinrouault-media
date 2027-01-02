@@ -28,7 +28,7 @@ Depuis plusieurs années, Google répond directement dans ses résultats :
 - **les extraits optimisés** (*featured snippets*) reprennent un paragraphe d'une page ;
 - **les « Autres questions posées »** répondent aux questions associées ;
 - **les encadrés** météo, conversion, horaires, définitions, résultats sportifs ;
-- **les AI Overviews et l'AI Mode** rédigent une synthèse complète à partir de plusieurs sources.
+- **les [AI Overviews](/ai-overview/) et l'AI Mode** rédigent une synthèse complète à partir de plusieurs sources.
 
 Les assistants comme ChatGPT, Perplexity ou Gemini vont plus loin : l'utilisateur ne voit même plus la page de résultats.
 

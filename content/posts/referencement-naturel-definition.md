@@ -69,7 +69,7 @@ Pour la liste détaillée des leviers, j'ai écrit [Comment améliorer son réf�
 
 Deux choses, à mon sens, et elles ne vont pas dans le même sens.
 
-**Moins de clics sur une partie des requêtes.** Depuis le lancement des AI Overviews en France le 22 juillet 2026, Ahrefs a mesuré sur 963 sites français une baisse de près d'un quart du taux de clic pour les sites les plus exposés. Une page peut garder sa position et perdre ses visites. J'ai détaillé l'étude et ses limites dans [AI Overviews en France](/ai-overviews-france-ctr/).
+**Moins de clics sur une partie des requêtes.** Depuis le lancement des [AI Overviews](/ai-overview/) en France le 22 juillet 2026, Ahrefs a mesuré sur 963 sites français une baisse de près d'un quart du taux de clic pour les sites les plus exposés. Une page peut garder sa position et perdre ses visites. J'ai détaillé l'étude et ses limites dans [AI Overviews en France](/ai-overviews-france-ctr/).
 
 **Une nouvelle façon d'être visible.** Les réponses générées citent des sources. Être cité devient un objectif en soi, mesurable en partie. Les pages qui le sont ont des points communs : une réponse claire en début de section, des faits datés et sourcés, une marque identifiable. Rien de révolutionnaire : ce sont les qualités d'une bonne page, rendues plus nécessaires.
 
@@ -87,7 +87,7 @@ Ce que je peux dire : l'essentiel du coût est dans le contenu et le suivi, pas 
 
 ### Peut-on faire du référencement naturel gratuitement ?
 
-Oui, au sens où Google ne facture rien. La Search Console, l'outil d'inspection d'URL, Bing Webmaster Tools et PageSpeed Insights sont gratuits et suffisent pour démarrer. Le coût, c'est votre temps.
+Oui, au sens où Google ne facture rien. La [Search Console](/google-search-console/), l'outil d'inspection d'URL, Bing Webmaster Tools et PageSpeed Insights sont gratuits et suffisent pour démarrer. Le coût, c'est votre temps.
 
 ### Combien de temps pour voir des résultats ?
 

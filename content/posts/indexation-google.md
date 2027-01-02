@@ -52,7 +52,7 @@ Google décide d'enregistrer ou non la page. Il ne garde pas tout : une page jug
 
 ## Vérifier qu'une page est indexée
 
-- **L'outil d'inspection d'URL** de la Search Console : statut d'indexation, URL canonique retenue par Google, date de la dernière exploration, rendu de la page.
+- **L'outil d'inspection d'URL** de la [Search Console](/google-search-console/) : statut d'indexation, URL canonique retenue par Google, date de la dernière exploration, rendu de la page.
 - **Le rapport Indexation des pages** : vue d'ensemble des pages indexées et non indexées, avec la raison pour chacune.
 - **La commande `site:`** dans Google (`site:exemple.fr/ma-page`) : pratique pour un contrôle rapide, mais imprécise ; les données de la Search Console font foi.
 

@@ -44,7 +44,7 @@ Les trois se multiplient plus qu'ils ne s'additionnent : un excellent article su
 
 ## Avant de toucher à quoi que ce soit : 30 minutes dans la Search Console
 
-Le diagnostic se fait dans la [Google Search Console](https://search.google.com/search-console), gratuite. Si votre site n'y est pas déclaré, c'est la première chose à faire : sans elle, vous travaillez à l'aveugle.
+Le diagnostic se fait dans la [Google Search Console](https://search.google.com/search-console), gratuite. Si votre site n'y est pas déclaré, c'est la première chose à faire ([installation pas à pas](/google-search-console/)) : sans elle, vous travaillez à l'aveugle.
 
 1. **Indexation > Pages.** Comparez le nombre de pages indexées au nombre de pages que vous voulez voir dans Google. Un écart important (beaucoup de « Explorée, actuellement non indexée » ou de « Détectée, actuellement non indexée ») signifie que votre premier chantier est l'indexation, pas le contenu. Le détail des statuts : [comprendre l'indexation Google](/indexation-google/).
 2. **Performances > Résultats de recherche**, sur 3 mois, onglet Pages. Triez par impressions. Les pages qui ont beaucoup d'impressions et presque pas de clics sont vos gisements.
